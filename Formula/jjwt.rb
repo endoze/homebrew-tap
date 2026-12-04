@@ -1,25 +1,25 @@
 class Jjwt < Formula
   desc "jujutsu-backed worktrunk-compatible workspace manager"
   homepage "https://github.com/endoze/jjwt"
-  version "0.2.2"
+  version "0.2.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/endoze/jjwt/releases/download/v0.2.2/jjwt-aarch64-apple-darwin.tar.xz"
-      sha256 "236fd1275caa3141d991233029fb45219236d29db3ab1b0c3d9d3c9ab8e7faf5"
+      url "https://github.com/endoze/jjwt/releases/download/v0.2.3/jjwt-aarch64-apple-darwin.tar.xz"
+      sha256 "6250cd9739af846059895d14dbcdb35ce466f429366a614ffea1e7c0531e3b27"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/endoze/jjwt/releases/download/v0.2.2/jjwt-x86_64-apple-darwin.tar.xz"
-      sha256 "0ea6002c79d047cb6442136509823b77956988b865ae19bf126d96e8925cc611"
+      url "https://github.com/endoze/jjwt/releases/download/v0.2.3/jjwt-x86_64-apple-darwin.tar.xz"
+      sha256 "119341cdc53a5c46d724bb484a098bc394c55d76cba27d62811e531e1fa66ccd"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/endoze/jjwt/releases/download/v0.2.2/jjwt-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "05fb642c04692a42324ce150e2c7b86fabeb2531dd75e9aac7b9651fcb4bff43"
+      url "https://github.com/endoze/jjwt/releases/download/v0.2.3/jjwt-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "95e686d7f77523bb590ca6e1c8b997023928df211f48bff54bd3bc8e66b066d8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/endoze/jjwt/releases/download/v0.2.2/jjwt-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "d1a45800f6c299af5ef5f7566faf41a095e0743d1664ba6ee4180a38e3b51682"
+      url "https://github.com/endoze/jjwt/releases/download/v0.2.3/jjwt-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f15cc30abd714d83e4280a718cb76c869c1c62577e681c9b4e4058c7ea012dad"
     end
   end
   license "MIT"
